@@ -1,0 +1,41 @@
+/* components/Controls.css */
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.btn-control {
+  padding: 10px 24px;
+  border: 1px solid #1c1c1e;
+  border-radius: 20px;
+  cursor: pointer;
+  background: #0d0d0d;
+  color: #777;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+/* Белая кнопка как на скрине */
+.btn-control.active {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+.btn-report {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 20px;
+  background: #0d0d0d;
+  border: 1px solid #1c1c1e;
+  color: #777;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 14px;
+}

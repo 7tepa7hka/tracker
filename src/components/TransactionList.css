@@ -1,0 +1,10 @@
+/* components/TransactionList.css */
+.transaction-list-container {
+  margin-top: 30px;
+}
+
+.list-title {
+  font-size: 18px;
+  color: #888;
+  margin-bottom: 15px;
+}

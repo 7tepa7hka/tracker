@@ -1,0 +1,24 @@
+.balance-container {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.balance-label {
+  color: #555;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.balance-value {
+  font-size: 56px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.currency {
+  font-size: 24px;
+  color: #666;
+  margin-left: 5px;
+}

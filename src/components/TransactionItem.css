@@ -1,0 +1,29 @@
+/* components/TransactionItem.css */
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  background: #0d0d0d;
+  border: 1px solid #161616;
+}
+
+.item-title {
+  color: #fff;
+  font-size: 16px;
+}
+
+.item-amount {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.expense-color {
+  color: #ff5e5e;
+}
+
+.income-color {
+  color: #3cd070;
+}
